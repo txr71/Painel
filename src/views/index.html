@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel de Leads</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>Leads</h2>
+        <span class="subtitle">Últimos contatos</span>
+      </div>
+      <ul id="leadList"></ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="content">
+      <div class="content-header">
+        <h2>Detalhes do Lead</h2>
+        <span class="subtitle">Clique em um lead para ver mais</span>
+      </div>
+
+      <div id="leadDetails" class="empty">
+        <p>Selecione um lead para visualizar os dados.</p>
+      </div>
+    </main>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modalTitle"></h3>
+        <button class="close-btn" onclick="closeModal()">X</button>
+      </div>
+      <div id="modalBody"></div>
+      <div class="modal-footer">
+        <button class="delete-btn" id="modalDeleteBtn">Excluir Lead</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="configLoader.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
